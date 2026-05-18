@@ -68,6 +68,9 @@ Hugging Face Demo:
 https://huggingface.co/spaces/Manush2807/fifa-rating-predictor
 
 ---
+## 📸 Application Preview
+
+![FIFA Predictor UI](images/ui_demo.png)
 
 ## 📒 Kaggle Notebook
 
